@@ -1,0 +1,978 @@
+<!DOCTYPE html>
+<html lang="zh-CN" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>瑶韵千年 - 蓝靛瑶民族文化传承 | 非遗文化宣传</title>
+    <meta name="description" content="探索蓝靛瑶民族文化，了解蓝靛染布技艺、传统盛装、始祖传说与度戒仪式等非物质文化遗产，感受瑶族千年的文化传承与民族魅力。">
+    <meta name="keywords" content="蓝靛瑶,瑶族文化,蓝靛染布,传统盛装,银饰刺绣,始祖传说,度戒仪式,非遗文化,民族文化,瑶族服饰">
+    <meta name="author" content="瑶韵千年">
+    <meta name="robots" content="index, follow">
+    <meta property="og:title" content="瑶韵千年 - 蓝靛瑶民族文化传承">
+    <meta property="og:description" content="探索蓝靛瑶民族文化，了解蓝靛染布技艺、传统盛装、始祖传说与度戒仪式等非物质文化遗产。">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="zh_CN">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="瑶韵千年 - 蓝靛瑶民族文化传承">
+    <meta name="twitter:description" content="探索蓝靛瑶民族文化，感受瑶族千年的文化传承与民族魅力。">
+    <link rel="canonical" href="#">
+    <style>
+        /* 全局样式重置与基础设置 */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "Microsoft YaHei", "SimHei", sans-serif;
+        }
+
+        :root {
+            /* 民族风配色体系 */
+            --main-deep-blue: #0F2040;
+            --main-light-blue: #1A3A66;
+            --golden: #D4AF37;
+            --light-golden: #F0E6C8;
+            --cream-bg: #F8F3E9;
+            --dark-text: #222222;
+            --light-text: #FFFFFF;
+            --card-shadow: 0 4px 12px rgba(0,0,0,0.15);
+        }
+
+        body {
+            background-color: var(--cream-bg);
+            color: var(--dark-text);
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        /* 民族纹理背景通用类 */
+        .pattern-bg {
+            background-image:
+                linear-gradient(rgba(248, 243, 233, 0.95), rgba(248, 243, 233, 0.95)),
+                url("data:image/svg+xml,%3Csvg width='20' height='20' viewBox='0 0 20 20' xmlns='http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%3E%3Cpath d='M1 1l18 18M19 1L1 19' stroke='%23D4AF37' stroke-width='0.5' stroke-opacity='0.2'/%3E%3C/svg%3E");
+            background-repeat: repeat;
+        }
+
+        .dark-pattern-bg {
+            background-image:
+                linear-gradient(rgba(15, 32, 64, 0.98), rgba(15, 32, 64, 0.98)),
+                url("data:image/svg+xml,%3Csvg width='20' height='20' viewBox='0 0 20 20' xmlns='http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%3E%3Cpath d='M1 1l18 18M19 1L1 19' stroke='%23D4AF37' stroke-width='0.5' stroke-opacity='0.15'/%3E%3C/svg%3E");
+            background-repeat: repeat;
+        }
+
+        /* 汉堡菜单按钮 */
+        .hamburger {
+            display: none;
+            flex-direction: column;
+            gap: 5px;
+            cursor: pointer;
+            z-index: 1000;
+        }
+
+        .hamburger span {
+            width: 28px;
+            height: 3px;
+            background-color: var(--light-golden);
+            transition: all 0.3s ease;
+            border-radius: 2px;
+        }
+
+        .hamburger.active span:nth-child(1) {
+            transform: rotate(45deg) translate(5px, 5px);
+        }
+
+        .hamburger.active span:nth-child(2) {
+            opacity: 0;
+        }
+
+        .hamburger.active span:nth-child(3) {
+            transform: rotate(-45deg) translate(5px, -5px);
+        }
+
+        /* 导航栏样式 */
+        header {
+            width: 100%;
+            background-color: var(--main-deep-blue);
+            padding: 12px 5%;
+            position: sticky;
+            top: 0;
+            z-index: 999;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+        }
+
+        .nav-container {
+            max-width: 1400px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            color: var(--light-golden);
+            font-size: 18px;
+            font-weight: bold;
+        }
+
+        .logo::before {
+            content: "◆";
+            color: var(--golden);
+        }
+
+        .nav-menu {
+            display: flex;
+            gap: 40px;
+            list-style: none;
+        }
+
+        .nav-menu li a {
+            color: var(--light-golden);
+            text-decoration: none;
+            font-size: 15px;
+            transition: all 0.3s ease;
+            position: relative;
+        }
+
+        .nav-menu li a:hover {
+            color: var(--golden);
+        }
+
+        .nav-menu li a::after {
+            content: "";
+            position: absolute;
+            bottom: -4px;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background-color: var(--golden);
+            transition: width 0.3s ease;
+        }
+
+        .nav-menu li a:hover::after {
+            width: 100%;
+        }
+
+        /* Banner横幅样式 */
+        .banner {
+            width: 100%;
+            height: 90vh;
+            background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.6)), url('图1.png') center/cover no-repeat;
+            display: flex;
+            align-items: center;
+            padding: 0 8%;
+            color: var(--light-text);
+        }
+
+        .banner-content {
+            max-width: 600px;
+        }
+
+        .banner-subtitle {
+            font-size: 14px;
+            letter-spacing: 4px;
+            color: var(--light-golden);
+            margin-bottom: 12px;
+        }
+
+        .banner-title {
+            font-size: 56px;
+            font-weight: bold;
+            line-height: 1.2;
+            margin-bottom: 16px;
+            color: var(--light-text);
+        }
+
+        .banner-title span {
+            color: var(--golden);
+        }
+
+        .banner-desc {
+            font-size: 16px;
+            line-height: 1.8;
+            margin-bottom: 32px;
+            color: var(--light-golden);
+            max-width: 500px;
+        }
+
+        .banner-btns {
+            display: flex;
+            gap: 20px;
+        }
+
+        .btn-primary {
+            padding: 12px 28px;
+            background-color: var(--golden);
+            color: var(--main-deep-blue);
+            border: none;
+            border-radius: 4px;
+            font-size: 15px;
+            font-weight: bold;
+            cursor: pointer;
+            text-decoration: none;
+            transition: all 0.3s ease;
+        }
+
+        .btn-primary:hover {
+            background-color: #E6C258;
+            transform: translateY(-2px);
+        }
+
+        .btn-secondary {
+            padding: 12px 28px;
+            background-color: transparent;
+            color: var(--light-golden);
+            border: 2px solid var(--light-golden);
+            border-radius: 4px;
+            font-size: 15px;
+            font-weight: bold;
+            cursor: pointer;
+            text-decoration: none;
+            transition: all 0.3s ease;
+        }
+
+        .btn-secondary:hover {
+            background-color: var(--light-golden);
+            color: var(--main-deep-blue);
+            transform: translateY(-2px);
+        }
+
+        /* 通用板块标题样式 */
+        .section-title {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        .section-title .en-title {
+            font-size: 13px;
+            letter-spacing: 3px;
+            color: var(--golden);
+            margin-bottom: 8px;
+        }
+
+        .section-title .cn-title {
+            font-size: 32px;
+            font-weight: bold;
+            color: var(--main-deep-blue);
+            margin-bottom: 12px;
+        }
+
+        .section-title .title-desc {
+            font-size: 15px;
+            color: #555;
+            max-width: 700px;
+            margin: 0 auto;
+        }
+
+        .dark-title .cn-title {
+            color: var(--light-text);
+        }
+
+        .dark-title .title-desc {
+            color: var(--light-golden);
+            opacity: 0.8;
+        }
+
+        /* 文化印象板块 */
+        .culture-impression {
+            padding: 80px 5%;
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        .culture-cards {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 24px;
+            margin-bottom: 60px;
+        }
+
+        .culture-card {
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: var(--card-shadow);
+            transition: all 0.4s ease;
+        }
+
+        .culture-card:hover {
+            transform: translateY(-8px);
+        }
+
+        .culture-card-img {
+            width: 100%;
+            height: 280px;
+            object-fit: cover;
+        }
+
+        .culture-card-text {
+            padding: 20px;
+            background-color: #fff;
+        }
+
+        .culture-card-text .num {
+            font-size: 13px;
+            color: var(--golden);
+            font-weight: bold;
+            margin-bottom: 6px;
+        }
+
+        .culture-card-text h4 {
+            font-size: 18px;
+            color: var(--main-deep-blue);
+            margin-bottom: 8px;
+        }
+
+        .culture-card-text p {
+            font-size: 14px;
+            color: #666;
+            line-height: 1.6;
+        }
+
+        /* 蓝靛染布详情板块 */
+        .indigo-detail {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 40px;
+            align-items: center;
+            background-color: #fff;
+            border-radius: 12px;
+            padding: 40px;
+            box-shadow: var(--card-shadow);
+        }
+
+        .indigo-detail-img {
+            width: 100%;
+            border-radius: 8px;
+            object-fit: cover;
+        }
+
+        .indigo-detail-text h3 {
+            font-size: 28px;
+            color: var(--main-deep-blue);
+            margin-bottom: 16px;
+        }
+
+        .indigo-detail-text > p {
+            font-size: 15px;
+            line-height: 1.8;
+            color: #444;
+            margin-bottom: 24px;
+        }
+
+        .indigo-features {
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+        }
+
+        .feature-item {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .feature-item .tag {
+            width: 24px;
+            height: 24px;
+            border-radius: 50%;
+            background-color: var(--main-light-blue);
+            color: var(--golden);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 12px;
+            font-weight: bold;
+        }
+
+        .feature-item p {
+            font-size: 15px;
+            color: #444;
+        }
+
+        /* 传统盛装板块 */
+        .traditional-costume {
+            padding: 80px 5%;
+            background-color: var(--main-deep-blue);
+            color: var(--light-text);
+        }
+
+        .costume-container {
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        .costume-showcase {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 24px;
+            margin-bottom: 40px;
+        }
+
+        .costume-card {
+            border-radius: 8px;
+            overflow: hidden;
+            transition: all 0.4s ease;
+        }
+
+        .costume-card:hover {
+            transform: scale(1.03);
+        }
+
+        .costume-card img {
+            width: 100%;
+            height: 320px;
+            object-fit: cover;
+        }
+
+        .costume-card .label {
+            padding: 10px;
+            text-align: center;
+            background-color: rgba(212, 175, 55, 0.2);
+            color: var(--light-golden);
+            font-size: 14px;
+        }
+
+        .costume-features {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 24px;
+        }
+
+        .costume-feature-item {
+            background-color: rgba(255,255,255,0.05);
+            border-radius: 8px;
+            padding: 24px;
+            border-left: 3px solid var(--golden);
+        }
+
+        .costume-feature-item h4 {
+            font-size: 18px;
+            color: var(--golden);
+            margin-bottom: 12px;
+        }
+
+        .costume-feature-item p {
+            font-size: 14px;
+            line-height: 1.8;
+            color: var(--light-golden);
+            opacity: 0.9;
+        }
+
+        /* 始祖传说板块 */
+        .ancestor-legend {
+            padding: 80px 5%;
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        .legend-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 40px;
+            align-items: center;
+        }
+
+        .legend-text {
+            background-color: var(--main-deep-blue);
+            color: var(--light-text);
+            padding: 40px;
+            border-radius: 12px;
+        }
+
+        .legend-text h3 {
+            font-size: 28px;
+            color: var(--golden);
+            margin-bottom: 16px;
+        }
+
+        .legend-text > p {
+            font-size: 15px;
+            line-height: 1.9;
+            color: var(--light-golden);
+            margin-bottom: 32px;
+        }
+
+        .legend-text .big-text {
+            font-size: 48px;
+            font-weight: bold;
+            color: var(--golden);
+            text-align: center;
+            letter-spacing: 8px;
+        }
+
+        .legend-img {
+            width: 100%;
+            border-radius: 12px;
+            overflow: hidden;
+        }
+
+        .legend-img img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        /* 度戒仪式板块 */
+        .dujie-ceremony {
+            padding: 80px 5%;
+            background-color: var(--main-deep-blue);
+        }
+
+        .dujie-container {
+            max-width: 1400px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 1.2fr 1fr;
+            gap: 40px;
+            align-items: center;
+        }
+
+        .dujie-img {
+            width: 100%;
+            border-radius: 12px;
+            overflow: hidden;
+        }
+
+        .dujie-img img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .dujie-text {
+            color: var(--light-text);
+        }
+
+        .dujie-text h3 {
+            font-size: 32px;
+            margin-bottom: 16px;
+            color: var(--light-text);
+        }
+
+        .dujie-text .subtitle {
+            font-size: 15px;
+            color: var(--light-golden);
+            margin-bottom: 32px;
+            opacity: 0.8;
+        }
+
+        .dujie-desc {
+            background-color: rgba(255,255,255,0.08);
+            padding: 32px;
+            border-radius: 8px;
+            margin-bottom: 24px;
+        }
+
+        .dujie-desc p {
+            font-size: 15px;
+            line-height: 1.9;
+            color: var(--light-golden);
+        }
+
+        /* 影像长廊板块 */
+        .culture-gallery {
+            padding: 80px 5%;
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+        }
+
+        .gallery-item {
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: var(--card-shadow);
+            transition: all 0.4s ease;
+        }
+
+        .gallery-item:hover {
+            transform: scale(1.04);
+        }
+
+        .gallery-item img {
+            width: 100%;
+            height: 300px;
+            object-fit: cover;
+        }
+
+        .gallery-item .gallery-label {
+            padding: 12px;
+            text-align: center;
+            background-color: #fff;
+            color: var(--main-deep-blue);
+            font-weight: bold;
+            font-size: 15px;
+        }
+
+        /* 页脚样式 */
+        footer {
+            padding: 50px 5%;
+            background-color: var(--main-deep-blue);
+            text-align: center;
+            color: var(--light-golden);
+        }
+
+        .footer-title {
+            font-size: 24px;
+            color: var(--golden);
+            margin-bottom: 16px;
+            font-weight: bold;
+        }
+
+        .footer-desc {
+            max-width: 600px;
+            margin: 0 auto 20px;
+            font-size: 14px;
+            line-height: 1.8;
+            opacity: 0.8;
+        }
+
+        .footer-copyright {
+            font-size: 13px;
+            opacity: 0.6;
+            padding-top: 20px;
+            border-top: 1px solid rgba(212, 175, 55, 0.2);
+        }
+
+        /* 响应式适配 */
+        @media (max-width: 1024px) {
+            .culture-cards, .costume-showcase, .costume-features, .gallery-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+            .indigo-detail, .legend-content, .dujie-container {
+                grid-template-columns: 1fr;
+            }
+            .banner-title {
+                font-size: 42px;
+            }
+            .nav-menu {
+                gap: 20px;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .culture-cards, .costume-showcase, .costume-features, .gallery-grid {
+                grid-template-columns: 1fr;
+            }
+            .banner {
+                height: 70vh;
+            }
+            .banner-title {
+                font-size: 32px;
+            }
+            .hamburger {
+                display: flex;
+            }
+            .nav-menu {
+                position: fixed;
+                top: 0;
+                right: -100%;
+                width: 70%;
+                height: 100vh;
+                background-color: var(--main-deep-blue);
+                flex-direction: column;
+                padding-top: 80px;
+                padding-left: 30px;
+                gap: 30px;
+                transition: right 0.3s ease;
+                box-shadow: -5px 0 15px rgba(0,0,0,0.3);
+            }
+            .nav-menu.active {
+                right: 0;
+            }
+            .nav-menu li a {
+                font-size: 18px;
+            }
+            .section-title .cn-title {
+                font-size: 24px;
+            }
+            .nav-container {
+                justify-content: space-between;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- 导航栏 -->
+    <header role="banner">
+        <div class="nav-container">
+            <div class="logo" aria-label="瑶韵千年网站首页">瑶韵千年</div>
+            <nav role="navigation" aria-label="主导航">
+                <ul class="nav-menu">
+                    <li><a href="#culture" aria-label="跳转到文化印象板块">文化印象</a></li>
+                    <li><a href="#indigo" aria-label="跳转到蓝靛染布板块">蓝靛染布</a></li>
+                    <li><a href="#costume" aria-label="跳转到传统盛装板块">传统盛装</a></li>
+                    <li><a href="#legend" aria-label="跳转到始祖传说板块">始祖传说</a></li>
+                    <li><a href="#dujie" aria-label="跳转到度戒仪式板块">度戒仪式</a></li>
+                </ul>
+            </nav>
+            <div class="hamburger" role="button" aria-label="打开导航菜单" aria-expanded="false" tabindex="0">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </header>
+
+    <!-- Banner横幅 -->
+    <section class="banner" role="img" aria-label="蓝靛瑶文化主题横幅">
+        <div class="banner-content">
+            <p class="banner-subtitle">YAO ETHNIC CULTURE</p>
+            <h1 class="banner-title">蓝靛瑶文化<br><span>山林·银饰·蓝靛·传承</span></h1>
+            <p class="banner-desc">从蓝靛染布到节庆歌舞，从银饰盛装到始祖传说，瑶族文化在山林之间生生不息，代代相传。</p>
+            <div class="banner-btns">
+                <a href="#culture" class="btn-primary">走进瑶族文化</a>
+                <a href="#gallery" class="btn-secondary">影像长廊</a>
+            </div>
+        </div>
+    </section>
+
+    <main>
+        <!-- 文化印象板块 -->
+        <section class="culture-impression pattern-bg" id="culture" aria-labelledby="culture-title">
+        <div class="section-title">
+            <p class="en-title">CULTURAL IMPRESSION</p>
+            <h2 class="cn-title">多彩瑶韵，千年传承</h2>
+            <p class="title-desc">服饰、银饰、歌舞、染织与仪式共同构成瑶族文化的视觉符号与精神脉络，是刻在民族血脉里的传承印记。</p>
+        </div>
+
+        <div class="culture-cards">
+            <div class="culture-card">
+                <img src="图6.jpg" alt="节庆歌舞" class="culture-card-img">
+                <div class="culture-card-text">
+                    <p class="num">01</p>
+                    <h4>节庆歌舞</h4>
+                    <p>鼓乐、铜铃和彩裙，汇成山寨里最热烈的节日画卷，是瑶族人民表达喜悦与祝福的方式。</p>
+                </div>
+            </div>
+            <div class="culture-card">
+                <img src="图5.jpg" alt="银饰刺绣" class="culture-card-img">
+                <div class="culture-card-text">
+                    <p class="num">02</p>
+                    <h4>银饰刺绣</h4>
+                    <p>银饰叮当，纹样繁复，记录瑶族身份与手工之美，每一针每一线都是民族的文化密码。</p>
+                </div>
+            </div>
+            <div class="culture-card">
+                <img src="图4.png" alt="蓝靛染布" class="culture-card-img">
+                <div class="culture-card-text">
+                    <p class="num">03</p>
+                    <h4>蓝靛染布</h4>
+                    <p>天然蓝靛与扎染纹样，沉淀出山林生活的智慧，是蓝靛瑶最具代表性的民族符号。</p>
+                </div>
+            </div>
+            <div class="culture-card">
+                <img src="图7.png" alt="传统盛装" class="culture-card-img">
+                <div class="culture-card-text">
+                    <p class="num">04</p>
+                    <h4>传统盛装</h4>
+                    <p>深蓝衣袍配银饰流苏，一针一线绣出山峦纹路，是蓝靛瑶最耀眼的民族盛装。</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- 蓝靛染布详情 -->
+        <div class="indigo-detail" id="indigo">
+            <img src="图3.jpg" alt="蓝靛染布民俗" class="indigo-detail-img">
+            <div class="indigo-detail-text">
+                <h3>一抹靛蓝，染出山林记忆</h3>
+                <p>蓝靛瑶的名字就来自他们传承千年的蓝靛染布技艺。村寨的妇女们在水潭边，用天然板蓝根发酵制成的蓝靛染料浸染土布，再通过独特的扎染、蜡染手法，制作出带有瑶族图腾纹样的布料。这抹来自山林的蓝色，不仅是民族服饰的底色，更是蓝靛瑶最具代表性的传统民俗与文化印记。</p>
+                <div class="indigo-features">
+                    <div class="feature-item">
+                        <span class="tag">靛</span>
+                        <p>天然植物发酵制靛，零化学添加的传统工艺</p>
+                    </div>
+                    <div class="feature-item">
+                        <span class="tag">染</span>
+                        <p>扎染形成图腾纹样，每一块布料都是独一无二的作品</p>
+                    </div>
+                    <div class="feature-item">
+                        <span class="tag">晾</span>
+                        <p>山风日光中自然成色，沉淀出温润深沉的民族蓝</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 传统盛装板块 -->
+    <section class="traditional-costume dark-pattern-bg" id="costume">
+        <div class="costume-container">
+            <div class="section-title dark-title">
+                <p class="en-title">TRADITIONAL COSTUME</p>
+                <h2 class="cn-title">深蓝盛装，银光流转</h2>
+                <p class="title-desc">深蓝主色、银饰流苏和山岭纹样，构成瑶族节日盛装最鲜明的视觉记忆，是穿在身上的民族史诗。</p>
+            </div>
+
+            <div class="costume-showcase">
+                <div class="costume-card">
+                    <img src="图7.png" alt="传统盛装">
+                    <div class="label">传统盛装</div>
+                </div>
+                <div class="costume-card">
+                    <img src="图3.jpg" alt="银饰刺绣">
+                    <div class="label">银饰刺绣</div>
+                </div>
+                <div class="costume-card">
+                    <img src="图6.jpg" alt="节日盛装">
+                    <div class="label">节日盛装</div>
+                </div>
+            </div>
+
+            <div class="costume-features">
+                <div class="costume-feature-item">
+                    <h4>深蓝主色</h4>
+                    <p>蓝靛瑶女性盛装以自染的深蓝色为主色调，这抹蓝色既来自传承千年的染布技艺，也象征着山林、天空与土地，是民族与自然共生的见证。</p>
+                </div>
+                <div class="costume-feature-item">
+                    <h4>银饰流苏</h4>
+                    <p>盛装搭配精美的多层银项圈、银耳坠与头帕银饰，头帕上垂下的银饰流苏在走动时叮当作响，银光流转间，是节日里山寨最亮眼的风景。</p>
+                </div>
+                <div class="costume-feature-item">
+                    <h4>山岭纹样</h4>
+                    <p>上衣的刺绣纹样多是模仿山岭、田埂、花草与河流，每一个纹样都有着专属的民族寓意，象征着蓝靛瑶和山林土地的紧密联结，是刻在服饰上的民族记忆。</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 始祖传说板块 -->
+    <section class="ancestor-legend pattern-bg" id="legend">
+        <div class="section-title">
+            <p class="en-title">ANCESTOR LEGEND</p>
+            <h2 class="cn-title">盘瓠始祖传说</h2>
+            <p class="title-desc">山林传说，族源记忆，是蓝靛瑶代代口耳相传的民族起源</p>
+        </div>
+
+        <div class="legend-content">
+            <div class="legend-text">
+                <h3>山林传说·族源记忆</h3>
+                <p>这张图讲述了蓝靛瑶关于 “盘瓠” 的始祖故事。盘瓠是一只神犬，帮助高辛帝打败外敌，迎娶帝女成为蓝靛瑶的先祖。传说中盘瓠化身的青年和帝女在山林间相伴，繁衍生息，成为了蓝靛瑶的起源。</p>
+                <p>传说中的盘瓠代表着勇敢、忠诚与族群源流，也让山林中的起源记忆，在歌谣、仪式和口述传统中代代相传，成为蓝靛瑶民族身份的核心印记。</p>
+                <div class="big-text">盘瓠</div>
+            </div>
+            <div class="legend-img">
+                <img src="图1.png" alt="盘瓠始祖传说">
+            </div>
+        </div>
+    </section>
+
+    <!-- 度戒仪式板块 -->
+    <section class="dujie-ceremony dark-pattern-bg" id="dujie">
+        <div class="dujie-container">
+            <div class="dujie-img">
+                <img src="图8.jpg" alt="度戒仪式">
+            </div>
+            <div class="dujie-text">
+                <div class="section-title dark-title" style="text-align: left;">
+                    <p class="en-title">COMING-OF-AGE CEREMONY</p>
+                    <h2 class="cn-title">度戒仪式，火光中的成人礼</h2>
+                    <p class="title-desc" style="text-align: left; margin: 0;">火光、鼓声与族人的见证，让成人礼成为勇气、家族责任与传统延续的庄重时刻</p>
+                </div>
+                <div class="dujie-desc">
+                    <p>度戒是蓝靛瑶男性的成人礼，是民族文化中最庄重的仪式之一。仪式中，少年在师公的带领下，通过 “上刀山”“下火海” 等一系列象征勇气与信念的考验，完成仪式后，就正式成为家族里可以独当一面的成年人，拥有了参与家族事务、传承民族文化的资格。</p>
+                    <br>
+                    <p>这不仅是一场成长的仪式，更是蓝靛瑶对勇气与传承的庄重诠释，是民族精神在年轻一代身上的延续与新生。</p>
+                </div>
+                <a href="#gallery" class="btn-primary">了解仪式文化</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 影像长廊板块 -->
+    <section class="culture-gallery pattern-bg" id="gallery">
+        <div class="section-title">
+            <p class="en-title">CULTURAL GALLERY</p>
+            <h2 class="cn-title">瑶族文化影像长廊</h2>
+            <p class="title-desc">透过服饰、银饰、染布、仪式与节庆场景，感受瑶族文化的绚丽、庄重与生生不息的生命力</p>
+        </div>
+
+        <div class="gallery-grid">
+            <div class="gallery-item">
+                <img src="图6.jpg" alt="节庆歌舞">
+                <div class="gallery-label">节庆歌舞</div>
+            </div>
+            <div class="gallery-item">
+                <img src="图5.jpg" alt="银饰刺绣">
+                <div class="gallery-label">银饰刺绣</div>
+            </div>
+            <div class="gallery-item">
+                <img src="图4.png" alt="蓝靛染布">
+                <div class="gallery-label">蓝靛染布</div>
+            </div>
+            <div class="gallery-item">
+                <img src="图8.jpg" alt="度戒仪式">
+                <div class="gallery-label">度戒仪式</div>
+            </div>
+            <div class="gallery-item">
+                <img src="图2.png" alt="手工器物">
+                <div class="gallery-label">手工器物</div>
+            </div>
+            <div class="gallery-item">
+                <img src="图7.png" alt="山寨风光">
+                <div class="gallery-label">山寨风光</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 页脚 -->
+    <footer>
+        <h3 class="footer-title">瑶韵千年</h3>
+        <p class="footer-desc">以影像记录民族之美，以网页传递文化之声。山林有歌，银饰有声，蓝靛有色，传承有光。</p>
+        <p class="footer-copyright">© 2024 蓝靛瑶民族文化传承 | 非遗文化宣传</p>
+    </footer>
+
+    <!-- 移动端菜单脚本 -->
+    <script>
+        const hamburger = document.querySelector('.hamburger');
+        const navMenu = document.querySelector('.nav-menu');
+        const navLinks = document.querySelectorAll('.nav-menu li a');
+
+        // 汉堡菜单点击切换
+        if (hamburger) {
+            hamburger.addEventListener('click', function() {
+                hamburger.classList.toggle('active');
+                navMenu.classList.toggle('active');
+                document.body.style.overflow = navMenu.classList.contains('active') ? 'hidden' : '';
+            });
+        }
+
+        // 点击菜单链接后关闭菜单
+        navLinks.forEach(link => {
+            link.addEventListener('click', function() {
+                hamburger.classList.remove('active');
+                navMenu.classList.remove('active');
+                document.body.style.overflow = '';
+            });
+        });
+
+        // 点击菜单外部关闭菜单
+        document.addEventListener('click', function(e) {
+            if (!hamburger.contains(e.target) && !navMenu.contains(e.target) && navMenu.classList.contains('active')) {
+                hamburger.classList.remove('active');
+                navMenu.classList.remove('active');
+                document.body.style.overflow = '';
+            }
+        });
+
+        // 平滑滚动到锚点
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+    </script>
+</body>
+</html>
